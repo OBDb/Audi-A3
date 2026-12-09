@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22118B|f=2025-;-2020
+test_cases:
+- expected_values:
+    A3_PQ35_CAMS_EDGE_POS_4: 2067.9375
+  response: 7E80562118B833F
+- expected_values:
+    A3_PQ35_CAMS_EDGE_POS_4: 2110
+  response: 7E80562118B85E0
