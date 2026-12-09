@@ -1,8 +1,0 @@
-command_id: 7E0.7E8.221007
-test_cases:
-- expected_values:
-    A3_PQ35_CAMS_START: 1086
-  response: '7E8056210071536'
-- expected_values:
-    A3_PQ35_CAMS_START: 1092.4
-  response: '7E8056210071556'

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211BD|f=2025-;-2020
+test_cases:
+- expected_values:
+    A3_EOT_ECM: 14.8
+  response: 7E8056211BD0B3F
+- expected_values:
+    A3_EOT_ECM: 60.2
+  response: 7E8056211BD0D05
+- expected_values:
+    A3_EOT_ECM: 82.4
+  response: 7E8056211BD0DE3
+- expected_values:
+    A3_EOT_ECM: 87.4
+  response: 7E8056211BD0E15

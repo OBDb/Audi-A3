@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211BE|f=2025-;-2020
+test_cases:
+- expected_values:
+    A3_PQ35_OIL_T_2: null
+  response: 7E8056211BE0001
+- expected_values:
+    A3_PQ35_OIL_T_2: null
+  response: 7E8056211BEFFC9
+- expected_values:
+    A3_PQ35_OIL_T_2: null
+  response: 7E8056211BEFFF8
