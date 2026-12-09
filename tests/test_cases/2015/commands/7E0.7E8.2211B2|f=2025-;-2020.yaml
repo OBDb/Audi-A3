@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211B2|f=2025-;-2020
+test_cases:
+- expected_values:
+    A3_EXH_GAS_T_SENS_3: 59.2
+  response: 7E8056211B20CFB
+- expected_values:
+    A3_EXH_GAS_T_SENS_3: 110.9
+  response: 7E8056211B20F00
+- expected_values:
+    A3_EXH_GAS_T_SENS_3: 290
+  response: 7E8056211B215FF
+- expected_values:
+    A3_EXH_GAS_T_SENS_3: 350.5
+  response: 7E8056211B2185C

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211BD|f=2025-;-2020
+test_cases:
+- expected_values:
+    A3_EOT_ECM: null
+  response: 7E8056211BD0000
+- expected_values:
+    A3_EOT_ECM: null
+  response: 7E8056211BD1BFD
+- expected_values:
+    A3_EOT_ECM: null
+  response: 7E8056211BD1E36
