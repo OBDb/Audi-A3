@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A3_CLIMATE_LEG_DEFL_T: 39.33333
   response: 7B00462261176
+- expected_values:
+    A3_CLIMATE_LEG_DEFL_T: 50.33333
+  response: 7B00462261197

@@ -1,5 +1,14 @@
 command_id: 710.77A.222A07
 test_cases:
 - expected_values:
-    A3_BAT_V_2A07: 14.694
-  response: 77A05622A0729C6
+    A3_BAT_V_2A07: 12.363
+  response: 77A05622A0720AB
+- expected_values:
+    A3_BAT_V_2A07: 12.709
+  response: 77A05622A072205
+- expected_values:
+    A3_BAT_V_2A07: 14.747
+  response: 77A05622A0729FB
+- expected_values:
+    A3_BAT_V_2A07: 14.793
+  response: 77A05622A072A29

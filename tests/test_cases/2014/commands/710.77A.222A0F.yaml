@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A3_USE_BAT_CHG: 21
   response: 77A04622A0F15
+- expected_values:
+    A3_USE_BAT_CHG: 26
+  response: 77A04622A0F1A

@@ -4,4 +4,9 @@ test_cases:
     A3_HYD_BRAKE_BOOST_ACTIVE: 0
   response: |-
     77D100C62181000000A
+    77D21FD387FFFFFFFAA
+- expected_values:
+    A3_HYD_BRAKE_BOOST_ACTIVE: 0
+  response: |-
+    77D100C62181000000A
     77D21FD637FFFFFFFAA

@@ -1,6 +1,12 @@
 command_id: 713.77D.221804|fc=1,f=-2020
 test_cases:
 - expected_values:
+    A3_MQB_SWA_ALT: -70
+  response: |-
+    77D1011621804000000
+    77D2114008100020200
+    77D22FF60FF60AAAAAA
+- expected_values:
     A3_MQB_SWA_ALT: 101.9375
   response: |-
     77D1011621804FFFC00

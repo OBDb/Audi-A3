@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.22113F|f=2025-;-2020
 test_cases:
 - expected_values:
+    A3_FUEL_CONS: 0.65
+  response: 7E80562113F0041
+- expected_values:
     A3_FUEL_CONS: 1.43
   response: 7E80562113F008F

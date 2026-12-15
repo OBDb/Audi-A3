@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.2211E6|f=2025-;-2020
 test_cases:
 - expected_values:
+    A3_MQB_DPF_EXH_VOL: 16.3
+  response: 7E8056211E600A3
+- expected_values:
     A3_MQB_DPF_EXH_VOL: 26.4
   response: 7E8056211E60108
