@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A3_MQB_SWA: 12.81
   response: 77C06621812006601
+- expected_values:
+    A3_MQB_SWA: -8.69
+  response: 77C06621812FFBA01

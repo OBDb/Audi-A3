@@ -5,4 +5,10 @@ test_cases:
   response: 7E8056211BE0013
 - expected_values:
     A3_PQ35_OIL_T_2: null
+  response: 7E8056211BE0017
+- expected_values:
+    A3_PQ35_OIL_T_2: null
+  response: 7E8056211BE0024
+- expected_values:
+    A3_PQ35_OIL_T_2: null
   response: 7E8056211BE0082

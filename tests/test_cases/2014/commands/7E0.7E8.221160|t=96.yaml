@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     A3_ODO_HD: 137919.661
   response: 7E80762116008387CAD
+- expected_values:
+    A3_ODO_HD: 142920.698
+  response: 7E8076211600884CBFA
+- expected_values:
+    A3_ODO_HD: 142933.805
+  response: 7E8076211600884FF2D
+- expected_values:
+    A3_ODO_HD: 142935.403
+  response: 7E8076211600885056B
+- expected_values:
+    A3_ODO_HD: 142942.731
+  response: 7E8076211600885220B

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A3_CLIMATE_T_AFTER_EVAP: 0.33333
   response: 7B00562261201EE
+- expected_values:
+    A3_CLIMATE_T_AFTER_EVAP: 0.33333
+  response: 7B00562261201F4

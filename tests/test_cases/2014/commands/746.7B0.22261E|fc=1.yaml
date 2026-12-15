@@ -2,4 +2,7 @@ command_id: 746.7B0.22261E|fc=1
 test_cases:
 - expected_values:
     A3_MQB_RECIRC_FLAP_ACT: 34562
+  response: 7B00662261E87027F
+- expected_values:
+    A3_MQB_RECIRC_FLAP_ACT: 34562
   response: 7B00662261E870281

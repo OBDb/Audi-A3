@@ -4,3 +4,7 @@ test_cases:
     A3_BDD_ACTIVE: 0
     A3_BDD_ODO: 137384
   response: 77D0762180E800218A8
+- expected_values:
+    A3_BDD_ACTIVE: 0
+    A3_BDD_ODO: 142873
+  response: 77D0762180E80022E19

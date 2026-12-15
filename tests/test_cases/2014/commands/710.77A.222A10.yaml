@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A3_BAT_V_AT_REST: 12.2
   response: 77A04622A1020
+- expected_values:
+    A3_BAT_V_AT_REST: 12.6
+  response: 77A04622A1024

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A3_WARM_UPS: 39
   response: 7E80462F43027
+- expected_values:
+    A3_WARM_UPS: 141
+  response: 7E80462F4308D

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A3_MISFIRES__CYL__2: 22493
   response: 7E80562115257DD
+- expected_values:
+    A3_MISFIRES__CYL__2: 24271
+  response: 7E8056211525ECF

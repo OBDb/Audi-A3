@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     A3_CLR_DIST: 2625
   response: 7E80562F4310A41
+- expected_values:
+    A3_CLR_DIST: 4368
+  response: 7E80562F4311110
+- expected_values:
+    A3_CLR_DIST: 4390
+  response: 7E80562F4311126

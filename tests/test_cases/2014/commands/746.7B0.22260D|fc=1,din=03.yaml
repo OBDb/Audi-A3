@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A3_CLIMATE_FR_R_DEFL_T: 38.66667
   response: 7B00462260D74
+- expected_values:
+    A3_CLIMATE_FR_R_DEFL_T: 42.66667
+  response: 7B00462260D80

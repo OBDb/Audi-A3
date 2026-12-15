@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A3_PQ35_CAMS_END: -374
   response: 7E805621341F8B2
+- expected_values:
+    A3_PQ35_CAMS_END: -244.8
+  response: 7E805621341FB38

@@ -1,5 +1,8 @@
 command_id: 714.77E.22224B|din=03
 test_cases:
 - expected_values:
+    A3_DASH_OIL_THERMAL_WEAR: 10
+  response: 77E0562224B000A
+- expected_values:
     A3_DASH_OIL_THERMAL_WEAR: 36
   response: 77E0562224B0024

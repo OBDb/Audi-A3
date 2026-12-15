@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.221159
 test_cases:
 - expected_values:
+    A3_MAX_CHA_CUR_2: 311
+  response: 7E8056211590C26
+- expected_values:
     A3_MAX_CHA_CUR_2: 312.9
   response: 7E8056211590C39

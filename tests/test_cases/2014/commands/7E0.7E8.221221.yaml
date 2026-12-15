@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A3_PQ35_ACCEL_PED_1: 1.8
   response: '7E8056212210009'
+- expected_values:
+    A3_PQ35_ACCEL_PED_1: -4.2
+  response: 7E805621221FFEB
