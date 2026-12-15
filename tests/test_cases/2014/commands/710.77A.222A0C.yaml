@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     A3_BAT_SOC: 58
   response: 77A04622A0C3A
+- expected_values:
+    A3_BAT_SOC: 77
+  response: 77A04622A0C4D
