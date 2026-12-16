@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     A3_ODO: 143035
   response: 7E8076210E000022EBB
+- expected_values:
+    A3_ODO: 143080
+  response: 7E8076210E000022EE8

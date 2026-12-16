@@ -1,20 +1,14 @@
 command_id: 7E0.7E8.2211BA|t=96
 test_cases:
 - expected_values:
-    A3_OIL_LEVEL: 6.0296
-  response: 7E8056211BA3AE2
+    A3_OIL_LEVEL: 5.7068
+  response: 7E8056211BA37BB
 - expected_values:
-    A3_OIL_LEVEL: 6.62
-  response: 7E8056211BA40A6
-- expected_values:
-    A3_OIL_LEVEL: 6.6268
-  response: 7E8056211BA40B7
-- expected_values:
-    A3_OIL_LEVEL: 6.6388
-  response: 7E8056211BA40D5
-- expected_values:
-    A3_OIL_LEVEL: 6.6456
-  response: 7E8056211BA40E6
+    A3_OIL_LEVEL: 6.4508
+  response: 7E8056211BA3EFF
 - expected_values:
     A3_OIL_LEVEL: 6.6576
   response: 7E8056211BA4104
+- expected_values:
+    A3_OIL_LEVEL: 7.2696
+  response: 7E8056211BA46FE
