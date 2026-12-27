@@ -1,0 +1,14 @@
+command_id: 746.7B0.22260C|fc=1,din=03
+test_cases:
+- expected_values:
+    A3_CLIMATE_FR_L_DEFL_T: 33.33333
+  response: 7B00462260C64
+- expected_values:
+    A3_CLIMATE_FR_L_DEFL_T: 33.66667
+  response: 7B00462260C65
+- expected_values:
+    A3_CLIMATE_FR_L_DEFL_T: 34
+  response: 7B00462260C66
+- expected_values:
+    A3_CLIMATE_FR_L_DEFL_T: 36
+  response: 7B00462260C6C

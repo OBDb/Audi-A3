@@ -1,0 +1,8 @@
+command_id: 746.7B0.222626|fc=1,din=03
+test_cases:
+- expected_values:
+    A3_CLIMATE_FR_R_T_FLP_ACT_VALUE: 14
+  response: 7B00662262600DF1C
+- expected_values:
+    A3_CLIMATE_FR_R_T_FLP_ACT_VALUE: 14
+  response: 7B00662262600E01C

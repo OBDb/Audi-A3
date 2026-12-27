@@ -1,0 +1,17 @@
+command_id: 714.77E.2222B8|fc=1
+test_cases:
+- expected_values:
+    A3_ODO_MILEAGE_HR: 107079.198
+  response: 77E076222B80661E61E
+- expected_values:
+    A3_ODO_MILEAGE_HR: 107081.071
+  response: 77E076222B80661ED6F
+- expected_values:
+    A3_ODO_MILEAGE_HR: 107081.926
+  response: 77E076222B80661F0C6
+- expected_values:
+    A3_ODO_MILEAGE_HR: 107082.698
+  response: 77E076222B80661F3CA
+- expected_values:
+    A3_ODO_MILEAGE_HR: 107087.073
+  response: 77E076222B8066204E1

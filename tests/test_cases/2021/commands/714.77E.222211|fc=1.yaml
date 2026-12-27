@@ -1,0 +1,14 @@
+command_id: 714.77E.222211|fc=1
+test_cases:
+- expected_values:
+    A3_PQ35_CHG_AIR_P: 0
+  response: '77E0462221100'
+- expected_values:
+    A3_PQ35_CHG_AIR_P: 1.56863
+  response: '77E0462221104'
+- expected_values:
+    A3_PQ35_CHG_AIR_P: 5.09804
+  response: 77E046222110D
+- expected_values:
+    A3_PQ35_CHG_AIR_P: 10.98039
+  response: 77E046222111C

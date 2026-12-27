@@ -1,0 +1,17 @@
+command_id: 746.7B0.222612|fc=1,din=03
+test_cases:
+- expected_values:
+    A3_CLIMATE_T_AFTER_EVAP: 0.66667
+  response: 7B0056226120268
+- expected_values:
+    A3_CLIMATE_T_AFTER_EVAP: 0.66667
+  response: 7B005622612026E
+- expected_values:
+    A3_CLIMATE_T_AFTER_EVAP: 0.66667
+  response: 7B0056226120272
+- expected_values:
+    A3_CLIMATE_T_AFTER_EVAP: 0.66667
+  response: 7B0056226120274
+- expected_values:
+    A3_CLIMATE_T_AFTER_EVAP: 0.66667
+  response: 7B005622612028B

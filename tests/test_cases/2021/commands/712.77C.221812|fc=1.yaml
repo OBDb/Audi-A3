@@ -1,0 +1,17 @@
+command_id: 712.77C.221812|fc=1
+test_cases:
+- expected_values:
+    A3_MQB_SWA: 743.06
+  response: 77C056218121738
+- expected_values:
+    A3_MQB_SWA: 748.435
+  response: 77C056218121763
+- expected_values:
+    A3_MQB_SWA: 750.81
+  response: 77C056218121776
+- expected_values:
+    A3_MQB_SWA: 758.435
+  response: 77C0562181217B3
+- expected_values:
+    A3_MQB_SWA: 764.81
+  response: 77C0562181217E6
