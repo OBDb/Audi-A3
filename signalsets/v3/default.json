@@ -86,8 +86,7 @@
   ]},
 { "hdr": "710", "rax": "77A", "cmd": {"22": "2A0A"}, "freq": 5, "filter": { "to": 2020 }, "dbgfilter": { "to": 2012, "years": [2015, 2017], "from": 2019 },
   "signals": [
-    {"id": "A3_MQB_BAT_SEN_T", "path": "Battery", "fmt": {          "len": 8,  "max": 215,      "min": -40, "add": -40, "unit": "celsius"    }, "name": "Battery sensor temperature"},
-    {"id": "A3_MQB_ODO",       "path": "Trips",   "fmt": {"bix": 8, "len": 24, "max": 16777175,                         "unit": "kilometers" }, "name": "Odometer",                   "suggestedMetric": "odometer"}
+    {"id": "A3_MQB_BAT_SEN_T", "path": "Battery", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Battery sensor temperature"}
   ]},
 { "hdr": "710", "rax": "77A", "cmd": {"22": "2A0B"}, "freq": 5, "dbgfilter": { "to": 2012, "years": [2020, 2021, 2022], "from": 2024 },
   "signals": [
@@ -638,7 +637,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1135"}, "freq": 5, "filter": { "to": 2020, "from": 2025 }, "dbgfilter": { "to": 2013, "years": [2015, 2018], "from": 2020 },
   "signals": [
-    {"id": "A3_COOLANT_T", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Coolant temperature at radiator outlet"}
+    {"id": "A3_COOLANT_T", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "nullmin": -60, "nullmax": 150, "unit": "celsius" }, "name": "Coolant temperature at radiator outlet"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1139"}, "freq": 1, "dbgfilter": { "to": 2010, "years": [2013], "from": 2018 },
   "signals": [
