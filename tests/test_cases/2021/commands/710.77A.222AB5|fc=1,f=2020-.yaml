@@ -1,0 +1,27 @@
+command_id: 710.77A.222AB5|fc=1,f=2020-
+test_cases:
+- expected_values:
+    A3_RANGE_EST_CAN: 0
+  response: |-
+    77A100D622AB5028302
+    77A2183000007FF0000
+- expected_values:
+    A3_RANGE_EST_CAN: 0
+  response: |-
+    77A100D622AB5028402
+    77A2184000007FF0000
+- expected_values:
+    A3_RANGE_EST_CAN: 0
+  response: |-
+    77A100D622AB5028602
+    77A2186000007FF0000
+- expected_values:
+    A3_RANGE_EST_CAN: 0
+  response: |-
+    77A100D622AB5028702
+    77A2187000007FF0000
+- expected_values:
+    A3_RANGE_EST_CAN: 0
+  response: |-
+    77A100D622AB5028902
+    77A2189000007FF0000

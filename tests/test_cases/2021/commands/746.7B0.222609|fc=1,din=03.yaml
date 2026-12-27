@@ -1,0 +1,17 @@
+command_id: 746.7B0.222609|fc=1,din=03
+test_cases:
+- expected_values:
+    A3_AAT: 6
+  response: 7B00462260970
+- expected_values:
+    A3_AAT: 8
+  response: 7B00462260974
+- expected_values:
+    A3_AAT: 9
+  response: 7B00462260976
+- expected_values:
+    A3_AAT: 10
+  response: 7B00462260978
+- expected_values:
+    A3_AAT: 11
+  response: 7B0046226097A

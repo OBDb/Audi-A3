@@ -1,0 +1,17 @@
+command_id: 746.7B0.222611|fc=1,din=03
+test_cases:
+- expected_values:
+    A3_CLIMATE_LEG_DEFL_T: 39.33333
+  response: 7B00462261176
+- expected_values:
+    A3_CLIMATE_LEG_DEFL_T: 39.66667
+  response: 7B00462261177
+- expected_values:
+    A3_CLIMATE_LEG_DEFL_T: 40
+  response: 7B00462261178
+- expected_values:
+    A3_CLIMATE_LEG_DEFL_T: 40.33333
+  response: 7B00462261179
+- expected_values:
+    A3_CLIMATE_LEG_DEFL_T: 42.66667
+  response: 7B00462261180

@@ -1,0 +1,11 @@
+command_id: 746.7B0.222603|fc=1,din=03
+test_cases:
+- expected_values:
+    A3_CLIMATE_A_C_COMP_SPD: 2000
+  response: 7B00462260314
+- expected_values:
+    A3_CLIMATE_A_C_COMP_SPD: 3400
+  response: 7B00462260322
+- expected_values:
+    A3_CLIMATE_A_C_COMP_SPD: 4000
+  response: 7B00462260328

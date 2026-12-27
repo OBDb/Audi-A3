@@ -1,0 +1,11 @@
+command_id: FC00.FE0076.22295A|ta=76,c=17
+test_cases:
+- expected_values:
+    A3_ENG_ODO: 418
+  response: 17FE00760762295A0001A248
+- expected_values:
+    A3_ENG_ODO: 418
+  response: 17FE00760762295A0001A249
+- expected_values:
+    A3_ENG_ODO: 418
+  response: 17FE00760762295A0001A24A
